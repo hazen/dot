@@ -177,3 +177,4 @@ compinit
 # End of Docker CLI completions
 #eval "$(mise activate zsh)"
 eval "$(direnv hook zsh)"
+unset PAGER LESS
