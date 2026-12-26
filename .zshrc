@@ -158,7 +158,9 @@ fi
 # asdf Version Manager
 export ASDF_DATA_DIR="$HOME/.asdf"
 export PATH="$ASDF_DATA_DIR/shims:$PATH"
-export PATH="/opt/homebrew/opt/postgresql@16/bin":$PATH
+export PATH="/opt/homebrew/opt/postgresql@18/bin":$PATH
+export PATH="/opt/homebrew/opt/python3/libexec/bin:$PATH"
+export PATH="$HOME/.docker/bin:$PATH"
 
 if [ -f '${HOMEBREW_ROOT}/bin/kubectl' ]; then
   source <(kubectl completion zsh)
